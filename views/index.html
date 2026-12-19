@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <main class="calculator">
+        <p class="eyebrow">ASSIGNMENT 2 / NODE.JS</p>
+        <h1>BMI Calculator</h1>
+        <p class="intro">Enter your weight and height to calculate your body mass index.</p>
+        <form id="bmi-form" action="/calculate-bmi" method="post">
+            <label for="weight">Weight (kg)</label>
+            <input id="weight" name="weight" type="number" step="any" min="0" placeholder="e.g. 70" required>
+            <label for="height">Height (m)</label>
+            <input id="height" name="height" type="number" step="any" min="0" placeholder="e.g. 1.75" required>
+            <button type="submit">Calculate BMI</button>
+        </form>
+        <div id="result" class="result" role="status" aria-live="polite" hidden></div>
+        <section class="guide" aria-label="BMI categories">
+            <h2>BMI categories</h2>
+            <div><span class="dot underweight"></span>Underweight <span>Below 18.5</span></div>
+            <div><span class="dot normal"></span>Normal weight <span>18.5 to below 25</span></div>
+            <div><span class="dot overweight"></span>Overweight <span>25 to below 30</span></div>
+            <div><span class="dot obese"></span>Obese <span>30 and above</span></div>
+        </section>
+        <p class="note">BMI is a general screening measure for adults, not a diagnosis.</p>
+    </main>
+    <script src="/script.js"></script>
+</body>
+</html>
